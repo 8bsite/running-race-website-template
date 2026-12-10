@@ -14,15 +14,8 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__bar` `.nav__overlay` `.nav__menu` `.nav__close`
-  - `scene-script:course-climb`: `.course__track` `.course__part` `.part__alt`
-  - `scene-script:races-deal`: `.races__deck` `.race`
-  - `scene-script:kit-zoom`: `.kit__list`
-  - `scene-script:editions-sky`: `.editions__sky` `.ed__layer` `.ed__word` `.ed__year` `.ed__table` `.ed__day` `data-sky`
-  - `scene-script:trailday-stretch`: `.td__line`
-- `style="--len:N"` = characters in that display line, spaces included: `First light` is 11, `to last light` is 13, `Long` is 4, `Half` is 4, `Vertical` is 8, `Clear` is 5, `One` is 3, `day` is 3, `Solsta` is 6.
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- `style="--len:N"` = characters in that display line, spaces included: `First light` is 11, `to last light` is 13, `Long` is 4, `Half` is 4, `Vertical` is 8, `Clear` is 5, `Fog` is 3, `Snow` is 4, `Wind` is 4, `Heat` is 4, `Not run` is 7, `Storm` is 5, `One` is 3, `day` is 3, `Solsta` is 6.
 - Headings with a character count in style="--len:N" must be updated when the words change: the two headline lines on the first screen, the race names, the two words "One day" and the footer wordmark. The editions scene rewrites its own word's --len.
 - The course scene reads the altitude from the value attribute of each data element with the class part__alt (a plain number of metres), not from the visible text; keep both in step. It measures the part tiles, so tiles can be added or removed (no CSS rule counts them).
 - Each table row in the editions section has a data-sky value (clear, fog, snow, wind, heat, none or storm) that must match one of the seven sky layers in the held tile; the scene copies the weather word and the year from the row.
