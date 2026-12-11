@@ -1,0 +1,18 @@
+/* section:races: from the HTML version's <style data-8b-part="section:races"> block */
+@layer template.sections {
+#races { padding: var(--space-2) var(--space-1); overflow-x: clip; }
+#races .races__head { margin-bottom: clamp(28px, 4vw, 56px); }
+#races .races__deck { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-1); }
+#races .race { container-type: inline-size; display: grid; grid-template-rows: auto 1fr auto auto auto; gap: 14px; min-height: min(78vh, 660px); padding: clamp(18px, 2vw, 28px); }
+#races .race:nth-child(1) { z-index: 3; }
+#races .race:nth-child(2) { z-index: 2; }
+#races .race:nth-child(3) { z-index: 1; }
+#races .race__start { display: flex; justify-content: space-between; gap: 12px; }
+#races .race__name { align-self: end; font-size: min(132px, 100cqi / (var(--len) * 1.01)); }
+#races .race .m-text { max-width: 34ch; }
+@media (max-width: 899.98px) {
+  #races .races__deck { grid-template-columns: 1fr; }
+  #races .race { min-height: 0; grid-template-rows: auto; }
+  #races .race__name { margin-top: 56px; }
+}
+}

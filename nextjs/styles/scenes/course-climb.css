@@ -1,0 +1,28 @@
+/* scene:course-climb: from the HTML version's <style data-8b-part="scene:course-climb"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #course { padding: 0; --course-climb: 30vh; }
+  [data-8b-live] #course .course__stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: clip; display: flex; align-items: flex-end; padding: 0 0 clamp(24px, 6vh, 64px); }
+  [data-8b-live] #course .course__track { display: flex; align-items: flex-end; gap: var(--space-1); width: max-content; padding-inline: var(--space-1) 30vw; }
+  [data-8b-live] #course .course__intro { flex: none; width: min(36vw, 500px); align-self: center; padding: 0 2vw 0 0; }
+  [data-8b-live] #course .course__part { flex: none; width: clamp(270px, 27vw, 380px); margin-bottom: calc(var(--rise, 0) * var(--course-climb)); }
+  @media (max-width: 899.98px) {
+    [data-8b-live] #course { --course-climb: 15vh; }
+    [data-8b-live] #course .course__intro { width: 84vw; }
+    [data-8b-live] #course .course__part { width: 78vw; }
+    [data-8b-live] #course .course__track { padding-inline: var(--space-1) 10vw; }
+  }
+}
+}
+@layer template.scenes {
+@property --course-p { syntax: "<number>"; inherits: true; initial-value: 0; }
+[data-8b-live] #course { height: calc(100svh + var(--course-distance, 0px)); view-timeline: --course-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #course .course__track { animation-name: course-slide; animation-timeline: --course-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes course-slide { 0% { --course-p: 0; translate: 0px 0px; } 100% { --course-p: 1; translate: calc(-1 * var(--course-distance, 0px)) 0px; } }
+[data-8b-live] #course .course__part {
+  --course-arrive: clamp(0, var(--course-arrive-at, 1) + var(--course-arrive-by, 0) * var(--course-p), 1);
+  --course-pass: clamp(0, var(--course-pass-at, 0) + var(--course-pass-by, 0) * var(--course-p), 1);
+  translate: 0px calc(var(--rise, 0) * var(--course-climb) * (1 - var(--course-arrive)) * (1 - var(--course-arrive)));
+}
+[data-8b-live] #course .course__part .m-photo__light { translate: calc(34% * max(0, 1 - var(--course-pass) / .38) - 62% * max(0, (var(--course-pass) - .62) / .38)) 0px; }
+}

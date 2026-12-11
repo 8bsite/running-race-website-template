@@ -1,0 +1,23 @@
+/* section:entry: from the HTML version's <style data-8b-part="section:entry"> block */
+@layer template.sections {
+#entry { padding: var(--space-2) var(--space-1); }
+#entry .entry__board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(28px, 4vw, 72px); padding: clamp(22px, 3.6vw, 60px); }
+#entry .entry__intro { display: grid; gap: 22px; align-content: start; justify-items: start; }
+#entry .entry__dates { width: 100%; }
+#entry .entry__dates li { display: grid; grid-template-columns: minmax(8.5rem, auto) 1fr; gap: 4px 20px; padding: 14px 0; border-top: 2px solid var(--color-1); }
+#entry .entry__side { display: grid; gap: 28px; align-content: start; }
+#entry .entry__fees { width: 100%; border-collapse: collapse; }
+#entry .entry__fees th, #entry .entry__fees td { padding: 14px 14px 14px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-9); }
+#entry .entry__fees thead th { border-bottom: 2px solid var(--color-1); }
+#entry .entry__fees tbody th { font-family: var(--font-1); font-size: 20px; font-weight: 800; font-stretch: 125%; text-transform: uppercase; }
+#entry .entry__fees .fee { font-weight: 700; white-space: nowrap; }
+#entry .entry__tags { display: flex; flex-wrap: wrap; gap: 14px 16px; }
+@media (max-width: 899.98px) {
+  #entry .entry__board { grid-template-columns: 1fr; }
+  #entry .entry__dates li { grid-template-columns: 1fr; }
+  #entry .entry__fees thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #entry .entry__fees tbody tr { display: grid; grid-template-columns: 1fr auto auto; gap: 6px 16px; padding: 14px 0; border-bottom: 1px solid var(--color-9); }
+  #entry .entry__fees tbody th, #entry .entry__fees tbody td { padding: 0; border: 0; }
+  #entry .entry__fees .includes { grid-column: 1 / -1; }
+}
+}

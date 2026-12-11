@@ -1,0 +1,20 @@
+/* scene:kit-zoom: from the HTML version's <style data-8b-part="scene:kit-zoom"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #kit .kit__list li:not(.is-in) .kit__box { background-color: transparent; }
+  [data-8b-live] #kit .kit__list li:not(.is-in) .kit__box::after { opacity: 0; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #kit .kit__photo > img { animation-name: kit-figure-m-photo-img-scale; animation-timeline: --kit-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes kit-figure-m-photo-img-scale { 0% { scale: 2.1; } 100% { scale: 1; } }
+@media (min-width: 900px) {
+  [data-8b-live] #kit { timeline-scope: --kit-t1; }
+  [data-8b-live] #kit .kit__list { view-timeline: --kit-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #kit .kit__photo > img { animation-range: cover 20vh cover calc(100% - 62vh); }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #kit .kit__photo > img { animation-range: cover 5vh cover calc(100% - 25vh); }
+  [data-8b-live] #kit .kit__photo { view-timeline: --kit-t1 block; view-timeline-inset: 0; }
+}
+}

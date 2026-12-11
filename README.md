@@ -67,7 +67,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=runni
 ## Questions
 
 **Where does the race office form send its messages?**  
-Nowhere reliable yet. The form posts to a mailto address as plain text, so it only opens the visitor's mail program and does nothing on a device without one. Connect Formspree or Netlify Forms, or delete the form and keep the email and phone.
+Nowhere reliable yet. The form posts to a mailto address as plain text, so it only opens the visitor's mail program and does nothing on a device without one. Connect Formspree or Netlify Forms, or delete the form and keep the email and phone. React teams can take the repository's nextjs folder, a [free React website template](https://8b.com/templates/free-react/) under MIT with the same page, written in TypeScript.
 
 **What happens on a phone, in Firefox or with reduced motion?**  
 On a phone the race cards stack and a menu button opens a full-screen overlay. Without CSS scroll-driven animations, Firefox today, the page shows its finished layout: the course as a plain grid, every kit box ticked, the night photo whole; only the opening load-in plays. With reduced motion that stops too; hovers and the bar's slide still run.
@@ -83,6 +83,15 @@ Choose it for a yearly event with several distances, a ballot and volunteers. Th
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, form, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/running-race-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

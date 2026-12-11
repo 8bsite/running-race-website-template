@@ -1,0 +1,9 @@
+/* scene:races-deal: from the HTML version's <style data-8b-part="scene:races-deal"> block */
+@layer template.scenes {
+[data-8b-live] #races .races__deck { view-timeline: --races-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #races .races__deck > .race { animation-name: races-deal; animation-timeline: --races-t1; animation-range: cover 10vh cover calc(10vh + 70vh * var(--races-share, 1)); animation-timing-function: linear; animation-fill-mode: both; }
+@media (max-width: 899.98px) {
+  [data-8b-live] #races .races__deck > .race { animation-range: cover 10vh cover calc(10vh + (100% - 105vh) * var(--races-share, 1)); }
+}
+@keyframes races-deal { 0% { translate: var(--races-x, 0px) var(--races-y, 0px); rotate: var(--races-turn, 0deg); } 100% { translate: 0px 0px; rotate: 0deg; } }
+}

@@ -1,0 +1,17 @@
+/* section:orvalle: from the HTML version's <style data-8b-part="section:orvalle"> block */
+@layer template.sections {
+#orvalle { padding: var(--space-2) var(--space-1); }
+#orvalle .orvalle__head { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px 56px; align-items: end; margin-bottom: clamp(28px, 4vw, 56px); }
+#orvalle .orvalle__mosaic { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--radius-1); background: var(--color-1); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); aspect-ratio: 16 / 8.6; }
+#orvalle .orvalle__tile { position: relative; overflow: hidden; }
+#orvalle .orvalle__tile img { position: absolute; left: calc(var(--c) * -100%); top: calc(var(--r) * -100%); width: 300%; height: 200%; max-width: none; object-fit: cover; object-position: 50% 60%; filter: grayscale(1) contrast(1.05) brightness(1.4); }
+#orvalle .orvalle__light { position: absolute; inset: 0; mix-blend-mode: color; pointer-events: none; }
+#orvalle .orvalle__light i { position: absolute; top: -25%; bottom: -25%; left: 46%; width: 62%; background: radial-gradient(closest-side, var(--color-3), color-mix(in oklab, var(--color-3) 55%, transparent) 55%, transparent); }
+#orvalle .orvalle__foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 56px; margin-top: clamp(24px, 3vw, 40px); align-items: start; }
+#orvalle .orvalle__tags { display: flex; flex-wrap: wrap; gap: 14px 16px; }
+@media (max-width: 899.98px) {
+  #orvalle .orvalle__head, #orvalle .orvalle__foot { grid-template-columns: 1fr; }
+  #orvalle .orvalle__mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); aspect-ratio: 3 / 3.6; }
+  #orvalle .orvalle__tile img { left: calc(var(--mc) * -100%); top: calc(var(--mr) * -100%); width: 200%; height: 300%; object-position: 58% 60%; }
+}
+}

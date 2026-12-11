@@ -1,0 +1,35 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+#navigation { position: fixed; z-index: 50; inset: 0 0 auto; transition: translate .45s cubic-bezier(.5, 0, .2, 1); }
+#navigation.is-hidden { translate: 0 -110%; }
+#navigation .nav__bar { display: flex; align-items: center; gap: 24px; height: 64px; padding: 0 var(--space-1); background: var(--color-1); }
+#navigation .nav__brand { display: inline-flex; align-items: center; gap: 10px; color: var(--color-2); text-decoration: none; font-size: 20px; }
+#navigation .nav__brand .m-text-4 { font-size: 20px; font-stretch: 150%; }
+#navigation .nav__links { display: flex; gap: 22px; margin-left: auto; }
+#navigation .nav__links .m-link { font-size: 15px; color: var(--color-2); background-size: 100% 0; }
+#navigation .nav__cta { min-height: 42px; padding: 9px 18px; font-size: 15px; }
+#navigation .nav__menu { display: none; }
+#navigation .nav__overlay { position: fixed; inset: 0; z-index: 60; display: none; flex-direction: column; justify-content: space-between; gap: 32px; padding: 20px var(--space-1) 32px; background: var(--color-1); overflow: auto; }
+#navigation .nav__overlay.is-open { display: flex; }
+#navigation .nav__overlay-top { display: flex; justify-content: space-between; align-items: center; }
+#navigation .nav__overlay-links { display: grid; gap: 10px; }
+#navigation .nav__overlay-links a { color: var(--color-2); text-decoration: none; }
+@media (hover: hover) {
+  #navigation .nav__links .m-link:hover { background-size: 100% 100%; color: var(--color-1); }
+  #navigation .nav__overlay-links a:hover { color: var(--color-4); }
+}
+@media (max-width: 1080px) {
+  #navigation .nav__links { display: none; }
+  #navigation .nav__cta { margin-left: auto; }
+  #navigation .nav__menu { display: inline-grid; }
+}
+@media (max-width: 899.98px) {
+  #navigation .nav__bar { height: 58px; gap: 12px; }
+  #navigation .nav__cta { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+  #navigation .nav__menu { width: 42px; height: 42px; }
+}
+@media (max-width: 380px) {
+  #navigation .nav__brand .m-text-4 { font-size: 17px; }
+  #navigation .nav__cta { padding: 8px 11px; }
+}
+}

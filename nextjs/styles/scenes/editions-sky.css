@@ -1,0 +1,7 @@
+/* scene:editions-sky: from the HTML version's <style data-8b-part="scene:editions-sky"> block */
+@layer template.scenes {
+[data-8b-live] #editions { timeline-scope: --editions-t1; }
+[data-8b-live] #editions .ed__table { view-timeline: --editions-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #editions .ed__drift { animation-name: editions-span-ed-drift-translate; animation-timeline: --editions-t1; animation-range: cover 30vh cover calc(100% - 40vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes editions-span-ed-drift-translate { 0% { translate: 0px 0px; } 100% { translate: 0px 10%; } }
+}

@@ -1,0 +1,29 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #111111;
+  --color-2: #ececea;
+  --color-3: #ff4a14;
+  --color-4: #c2f47c;
+  --color-5: #8e6cf5;
+  --color-6: #f6b5e3;
+  --color-7: #c9f2e3;
+  --color-8: #ffc58c;
+  --color-9: #a3a3a3;
+  --color-10: #ffffff;
+  --color-11: #241a4a;
+  --color-12: #1d1d1d;
+  --font-1: "TikTok Sans", "TikTok Sans Fallback", "Arial Black", Arial, sans-serif;
+  --font-2: "Google Sans", "Google Sans Fallback", Arial, sans-serif;
+  --radius-1: 14px;
+  --radius-2: 999px;
+  --radius-3: 5px;
+  --shadow-1: 4px 4px 0 var(--color-1);
+  --shadow-2: 1px 1px 0 var(--color-1);
+  --shadow-3: 0 0 0 6px var(--color-1);
+  --shadow-4: 0 0 0 6px var(--color-4);
+  --shadow-5: 0 10px 24px color-mix(in oklab, var(--color-1) 45%, transparent);
+  --space-1: clamp(10px, 1.25vw, 18px);
+  --space-2: clamp(56px, 9vw, 140px);
+}
+}

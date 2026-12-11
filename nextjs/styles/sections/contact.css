@@ -1,0 +1,21 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { padding: var(--space-2) var(--space-1) 0; }
+#contact .contact__tile { display: grid; grid-template-rows: minmax(38vh, 1fr) auto; min-height: 100vh; min-height: 100svh; padding: var(--space-1); }
+#contact .contact__night { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, var(--color-11) 0%, color-mix(in oklab, var(--color-11) 75%, transparent) 26%, transparent 58%); pointer-events: none; }
+#contact .contact__glow { position: absolute; z-index: -1; left: 6%; right: 6%; top: 34%; height: 46%; background: radial-gradient(50% 50% at 50% 50%, var(--color-3), color-mix(in oklab, var(--color-3) 40%, transparent) 50%, transparent 72%); opacity: .75; pointer-events: none; }
+#contact .contact__sticker { align-self: start; margin: clamp(10px, 2vw, 24px); }
+#contact .contact__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--space-1); }
+#contact .contact__info, #contact .contact__form { padding: clamp(20px, 2.8vw, 40px); }
+#contact .contact__info { display: grid; gap: 22px; align-content: start; }
+#contact .contact__facts { display: grid; gap: 14px; }
+#contact .contact__facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 12px; padding-top: 14px; border-top: 2px solid var(--color-1); }
+#contact .contact__form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-content: start; }
+#contact .contact__form .wide { grid-column: 1 / -1; }
+#contact .contact__form .m-btn { justify-self: start; }
+@media (max-width: 899.98px) {
+  #contact .contact__tile { grid-template-rows: minmax(30vh, auto) auto; }
+  #contact .contact__grid, #contact .contact__form { grid-template-columns: 1fr; }
+  #contact .contact__facts div { grid-template-columns: 1fr; gap: 2px; }
+}
+}

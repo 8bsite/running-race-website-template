@@ -1,0 +1,13 @@
+/* scene:contact-dusk: from the HTML version's <style data-8b-part="scene:contact-dusk"> block */
+@property --contact-hour { syntax: '<number>'; inherits: true; initial-value: 0.78; }
+@layer template.scenes {
+[data-8b-live] #contact .contact__tile { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .m-surface-3__sky, [data-8b-live] #contact .contact__glow, [data-8b-live] #contact .contact__night { animation-timeline: --contact-t1; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #contact .m-surface-3__sky { animation-name: contact-span-m-surface-3-sky---hour; animation-range: cover 15vh cover calc(100% - 100vh); --hour: var(--contact-hour); }
+[data-8b-live] #contact .contact__glow { animation-name: contact-span-contact-glow-translate, contact-span-contact-glow-scale; animation-range: cover 15vh cover calc(100% - 100vh); transform: none; }
+[data-8b-live] #contact .contact__night { animation-name: contact-span-contact-night-opacity; animation-range: cover calc(20% - 8vh) cover calc(100% - 100vh); }
+@keyframes contact-span-m-surface-3-sky---hour { 0% { --contact-hour: 0.6; } 100% { --contact-hour: 0.78; } }
+@keyframes contact-span-contact-glow-translate { 0% { translate: 0px -60%; } 100% { translate: 0px 0px; } }
+@keyframes contact-span-contact-glow-scale { 0% { scale: 1.25; } 100% { scale: 1; } }
+@keyframes contact-span-contact-night-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+}

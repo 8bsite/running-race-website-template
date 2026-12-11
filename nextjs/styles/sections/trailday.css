@@ -1,0 +1,21 @@
+/* section:trailday: from the HTML version's <style data-8b-part="section:trailday"> block */
+@layer template.sections {
+#trailday { padding: var(--space-2) var(--space-1); container-type: inline-size; overflow: clip; }
+#trailday .td__word { display: grid; margin-bottom: clamp(28px, 4vw, 56px); }
+#trailday .td__line { display: block; white-space: nowrap; font-size: min(36vw, 100cqi / (var(--len) * 1.05)); line-height: .8; }
+#trailday .td__line + .td__line { justify-self: end; }
+#trailday .td__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: var(--space-1); }
+#trailday .td__photo { position: relative; min-height: 440px; }
+#trailday .td__photo > img { position: absolute; inset: 0; }
+#trailday .td__text { display: grid; gap: 18px; align-content: start; padding: clamp(20px, 2.4vw, 34px); }
+#trailday .td__steps { margin-top: 6px; }
+#trailday .td__steps li { display: grid; grid-template-columns: 34px 1fr; gap: 14px; padding: 14px 0; border-top: 2px solid var(--color-1); }
+#trailday .td__steps strong { display: block; font-weight: 700; }
+@media (max-width: 899.98px) {
+  #trailday .td__grid { grid-template-columns: 1fr 1fr; grid-template-areas: "text text" "a b"; }
+  #trailday .td__text { grid-area: text; }
+  #trailday .td__photo { min-height: 240px; }
+  #trailday .td__photo:first-child { grid-area: a; }
+  #trailday .td__photo:last-child { grid-area: b; }
+}
+}

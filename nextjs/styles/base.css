@@ -1,0 +1,20 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@layer template.base {
+/* font fallbacks */
+@font-face { font-family: "TikTok Sans Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 118.5%; ascent-override: 84.4%; descent-override: 25.3%; line-gap-override: 0%; }
+@font-face { font-family: "Google Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 100.8%; ascent-override: 96.2%; descent-override: 28.8%; line-gap-override: 0%; }
+@font-face { font-family: "Google Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 98.6%; ascent-override: 98.4%; descent-override: 29.4%; line-gap-override: 0%; }
+/* /font fallbacks */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: var(--8b-keep, 100%); }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 17px; line-height: 1.55; overflow-x: clip; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, h4, p, figure, ul, ol, dl, dd, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--color-4); outline-offset: 3px; box-shadow: var(--shadow-3); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 12px; top: 12px; z-index: 100; translate: 0 -200%; background: var(--color-4); color: var(--color-1); padding: 10px 16px; border-radius: var(--radius-3); }
+.skip:focus-visible { translate: 0 0; }
+}

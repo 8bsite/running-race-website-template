@@ -1,0 +1,7 @@
+/* scene:trailday-stretch: from the HTML version's <style data-8b-part="scene:trailday-stretch"> block */
+@layer template.scenes {
+[data-8b-live] #trailday-title { view-timeline: --trailday-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #trailday-title > .td__line { transform-origin: 0 50%; animation-name: trailday-stretch; animation-timeline: --trailday-t1; animation-range: cover 5vh cover calc(85% - 33.25vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #trailday-title > .td__line + .td__line { transform-origin: 100% 50%; animation-range: cover calc(15% - 1.75vh) cover calc(100% - 40vh); }
+@keyframes trailday-stretch { 0% { scale: var(--trailday-w0, .6) 1; } 12.5% { scale: var(--trailday-w1, .65) 1; } 25% { scale: var(--trailday-w2, .7) 1; } 37.5% { scale: var(--trailday-w3, .75) 1; } 50% { scale: var(--trailday-w4, .8) 1; } 62.5% { scale: var(--trailday-w5, .85) 1; } 75% { scale: var(--trailday-w6, .9) 1; } 87.5% { scale: var(--trailday-w7, .95) 1; } 100% { scale: 1 1; } }
+}

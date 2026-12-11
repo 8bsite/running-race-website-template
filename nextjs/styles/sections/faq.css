@@ -1,0 +1,15 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { padding: var(--space-2) var(--space-1); }
+#faq .faq__layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.7fr); gap: clamp(24px, 4vw, 64px); align-items: start; }
+#faq .faq__head { display: grid; gap: 24px; justify-items: start; }
+#faq .faq__list { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-1); align-items: start; }
+#faq .faq__item summary { display: flex; justify-content: space-between; align-items: start; gap: 18px; padding: 20px; cursor: pointer; list-style: none; }
+#faq .faq__item summary::-webkit-details-marker { display: none; }
+#faq .faq__item summary::after { content: ""; flex: none; width: 16px; height: 16px; margin-top: 2px; background: linear-gradient(var(--color-4), var(--color-4)) 50% 50% / 100% 3px no-repeat, linear-gradient(var(--color-4), var(--color-4)) 50% 50% / 3px 100% no-repeat; transition: rotate .3s ease; }
+#faq .faq__item[open] summary::after { rotate: 45deg; }
+#faq .faq__item p { padding: 0 20px 22px; }
+#faq .faq__note .m-link { font-weight: 600; }
+@media (hover: hover) { #faq .faq__item summary:hover { color: var(--color-4); } }
+@media (max-width: 899.98px) { #faq .faq__layout, #faq .faq__list { grid-template-columns: 1fr; } }
+}

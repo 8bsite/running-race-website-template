@@ -1,0 +1,4 @@
+/* scene:start-sky: from the HTML version's <style data-8b-part="scene:start-sky"> block */
+@layer template.scenes {
+[data-8b-live] #start .sky__frame .m-surface-3__sky i { animation: start-drift 7s ease-in-out infinite alternate; }
+}
