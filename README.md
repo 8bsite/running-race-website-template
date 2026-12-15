@@ -10,7 +10,7 @@ This running race website template is one free HTML file for a yearly mountain t
 
 <p align="center"><a href="https://8bsite.github.io/running-race-website-template/"><img src="previews/scroll.gif" alt="Running race website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -69,8 +69,8 @@ No agent? Click **[Use this template](https://github.com/new?template_name=runni
 **Where does the race office form send its messages?**  
 Nowhere reliable yet. The form posts to a mailto address as plain text, so it only opens the visitor's mail program and does nothing on a device without one. Connect Formspree or Netlify Forms, or delete the form and keep the email and phone. React teams can take the repository's nextjs folder, a [free React website template](https://8b.com/templates/free-react/) under MIT with the same page, written in TypeScript.
 
-**What happens on a phone, in Firefox or with reduced motion?**  
-On a phone the race cards stack and a menu button opens a full-screen overlay. Without CSS scroll-driven animations, Firefox today, the page shows its finished layout: the course as a plain grid, every kit box ticked, the night photo whole; only the opening load-in plays. With reduced motion that stops too; hovers and the bar's slide still run.
+**What happens on a phone, in older browsers or with reduced motion?**  
+On a phone the race cards stack and a menu button opens a full-screen overlay. Without CSS scroll-driven animations, older browsers, the page shows its finished layout: the course as a plain grid, every kit box ticked, the night photo whole; only the opening load-in plays. With reduced motion that stops too; hovers and the bar's slide still run.
 
 **Can I get a site like this without editing code?**  
 Yes, with [8B's AI website builder](https://8b.com/). You describe the race in a sentence and its engine designs a new site, not this template. Designing and restyling are free; publishing with hosting and SSL, full HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It runs inside Claude and ChatGPT too.
@@ -95,9 +95,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 126 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 126 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 111 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 111 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
